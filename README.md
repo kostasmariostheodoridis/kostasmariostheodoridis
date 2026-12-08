@@ -20,6 +20,18 @@ The demo uses a **mock AI provider** and labels its responses as simulated. The 
 
 [Repository](https://github.com/kostasmariostheodoridis/salespilot-ai) · [Technical documentation](https://github.com/kostasmariostheodoridis/salespilot-ai/blob/main/docs/ARCHITECTURE.md) · [Screenshots](https://github.com/kostasmariostheodoridis/salespilot-ai/tree/main/docs/screenshots)
 
+### SentinelSOC
+
+**SentinelSOC — Defensive Cybersecurity & Security Operations Platform**
+
+A full-stack defensive cybersecurity platform featuring normalized log ingestion, rule-based threat detection, security alert correlation, incident investigation, role-based access control, and AI-assisted security analysis.
+
+The AI demo uses simulated responses. Live OpenAI integration remains unverified.
+
+**Stack:** Python, FastAPI, SQLAlchemy, PostgreSQL, React, TypeScript, Docker, Pytest, Playwright.
+
+[Repository](https://github.com/kostasmariostheodoridis/sentinelsoc) · [Technical documentation](https://github.com/kostasmariostheodoridis/sentinelsoc/blob/main/docs/ARCHITECTURE.md) · [Screenshots](https://github.com/kostasmariostheodoridis/sentinelsoc/tree/main/docs/screenshots)
+
 ### Barbershop
 
 **Full-Stack Appointment Scheduling & Business Management Platform**
@@ -42,13 +54,14 @@ A browser-based workspace for one-to-one and group audio and video calls, screen
 
 ## Technical skills
 
-- **Languages:** JavaScript, TypeScript, SQL
+- **Languages:** JavaScript, TypeScript, Python, SQL
 - **Frontend:** React, Next.js, Tailwind CSS
-- **Backend:** Node.js, Express, Fastify, REST APIs
-- **Databases:** PostgreSQL, SQLite, Drizzle ORM
+- **Backend:** Node.js, Express, Fastify, FastAPI, Pydantic, REST APIs
+- **Databases:** PostgreSQL, SQLite, Drizzle ORM, SQLAlchemy, Alembic
 - **AI and automation:** OpenAI SDK, provider abstraction, structured outputs, Zod validation, workflow automation
+- **Defensive cybersecurity:** Security monitoring, log analysis, rule-based detection, incident management
 - **Real-time systems:** WebRTC, Socket.IO, Server-Sent Events
-- **Testing:** Vitest, Playwright, integration and end-to-end testing
+- **Testing:** Vitest, Pytest, Playwright, integration and end-to-end testing
 - **Infrastructure:** Docker, Docker Compose, Git, GitHub Actions, Linux
 
 ## Engineering approach
